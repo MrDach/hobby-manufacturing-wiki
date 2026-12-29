@@ -45,6 +45,9 @@ TODO: Add categories - I.e. hardware, bits, filament etc
 ### Bulgaria
 - https://vallder.com/ (CNC Components and electronics)
 
+### Poland
+- https://www.tme.eu/
+
 ## United States (US)
 - https://www.mcmaster.com/
 - https://www.toolstoday.com/
